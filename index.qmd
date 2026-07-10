@@ -1,5 +1,5 @@
 ---
-title: "quarto-website"
+title: "quarto-website-GECS"
 ---
 
 This is a Quarto website.
